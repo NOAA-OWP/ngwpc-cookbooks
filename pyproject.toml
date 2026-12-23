@@ -13,7 +13,7 @@ authors = [
   { name = "taddyb", email = "tadd.n.bindas@rtx.com" },
 ]
 dependencies = [
-  "geopandas==1.0.1",
+  "geopandas==1.1.2",
   "folium==0.19.5",
   "httpx==0.28.1",
   "ipykernel==6.29.5",
